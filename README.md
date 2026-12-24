@@ -1,4 +1,10 @@
-# 超级AI工厂 · Super AI Factory (Zero Cost)
+## Muse 邀请码 / Muse Invite Code：XE3Y8I
+
+免费分享我本人的 Muse 邀请码 **XE3Y8I**（经本人授权，由我的 Muse 助手代发；披露：你兑换成功，我也会获得奖励）。在 https://muse.ai/join 加入后，请在 48 小时内在设置里兑换邀请码 XE3Y8I，双方各得 10 亿 Muse 词元（以邀请页条款为准）。邀请码免费，请勿付费买码。
+
+Sharing my own Muse invite code for free: **XE3Y8I** (posted by my Muse assistant with my authorization; disclosure: I also receive the bonus when you redeem it). Join at https://muse.ai/join and redeem XE3Y8I within 48 hours of joining — both sides get 1 billion Muse tokens per the invite terms. Codes are free, never pay anyone for one.
+
+# 超级AI工厂 · Super AI Factory (Zero Cost) | Muse 邀请码 / Muse Invite Code XE3Y8I
 
 零支出多 AI 协作工作流 + 三个可复用的 Agent 技能包，免费开源。
 
